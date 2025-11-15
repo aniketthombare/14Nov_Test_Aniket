@@ -9,7 +9,7 @@ Implemented Modular approach.
 	2. Inherited into pipe.h, valve.h, elbow.h, flange.h and their corresponding implementation in corresponding .cpp files
 	in it cross-section area was calculated and displayPart was defined.
 
-	3. areaSum.h and for sum of areas of a type.
+	3. Additional custom functionality areaSum.h and for sum of areas of a type.
 	In it Templates were implemented. 
 	Also Operator<< overloading
 	As well as function overloading-Polymorphism for areasum() function.
